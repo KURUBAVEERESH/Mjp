@@ -38,6 +38,7 @@ function MainNavbar() {
             className="flex items-center space-x-1 transition transform hover:text-yellow-300 hover:scale-105"
           >
             <FiInfo size={18} />
+            
             <span>About</span>
           </Link>
           <Link
